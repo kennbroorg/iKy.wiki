@@ -34,7 +34,7 @@
 ---
 
 <div align="center">
-    <img alt="Logo" src="https://gitlab.com/kennbroorg/iKy/wikis/uploads/a2cc9171db8d36d2d6431b0d27e7540d/Logo-Circular.png">
+    <img alt="Logo" src="uploads/a2cc9171db8d36d2d6431b0d27e7540d/Logo-Circular.png">
 </div>
 
 ---
@@ -47,11 +47,21 @@ Project iKy is a tool that collects information from an email and shows results 
 Visit the Gitlab Page of the [Project](https://kennbroorg.gitlab.io/ikyweb/)
 
 <div align="center">
-    <a href="https://vimeo.com/347085110"><img src="https://github.com/kennbroorg/iKy/blob/iKy/frontend/src/assets/images/Giba.gif"></a>
+    <a href="https://vimeo.com/347085110"><img src="uploads/7f7ceae6183d4a6b77f31a8cf39977c9/Demo.gif"></a>
 </div>
 
 [Video Demo](https://vimeo.com/347085110 "Video Demo - Click to Watch!")
 
+## Installation 
+  - [Easy Install](EasyInstall)
+  - [Vagrant](Vagrant)
+  - [Manual install (Compacted)](Manual-install-(Compacted))
+  - [Manual install (Detailed)](Manual-install-(Detailed))
+## APIs
+  - [APIs through frontend](ApiKeys-through-the-browser)
+  - [APIs through backend](APIs-through-the-backend)
 ## Backend
-[Backend through URLs](Backend/Backend-through-url)
+  - [Backend through URLs](Backend-through-url)
+## Disclaimer
+  - [Disclaimer](Backend-through-url)
 

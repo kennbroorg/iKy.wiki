@@ -1,13 +1,13 @@
 - [iKy Wiki](Home)
 - [iKy Page](https://kennbroorg.gitlab.io/ikyweb/)
 - Installation
-  - [Easy Install](Installation/EasyInstall)
-  - [Vagrant](Installation/Vagrant)
-  - [Manual install (Compacted)](Installation/Manual-install-(Compacted))
-  - [Manual install (Detailed)](Installation/Manual-install-(Detailed))
+  - [Easy Install](EasyInstall)
+  - [Vagrant](Vagrant)
+  - [Manual install (Compacted)](Manual-install-(Compacted))
+  - [Manual install (Detailed)](Manual-install-(Detailed))
 - APIs
-  - [APIs through frontend](APIs/ApiKeys-through-the-browser)
-  - [APIs through backend](APIs/APIs-through-the-backend)
+  - [APIs through frontend](ApiKeys-through-the-browser)
+  - [APIs through backend](APIs-through-the-backend)
 - Backend
-  - [Backend through URL](Backend/Backend-through-url)
+  - [Backend through URL](Backend-through-url)
 - [Disclaimer](Disclaimer)
