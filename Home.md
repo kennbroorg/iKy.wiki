@@ -27,8 +27,9 @@
     <img alt="ghostproject" src="https://img.shields.io/badge/module-ghostproject-red.svg">
     <img alt="haveibeenpwned" src="https://img.shields.io/badge/module-haveibeenpwned-blue.svg">
     <img alt="emailrep.io" src="https://img.shields.io/badge/module-emailrep.io-blue.svg">
-    <img alt="emailrep.io" src="https://img.shields.io/badge/module-socialscan-blue.svg">
-    <img alt="emailrep.io" src="https://img.shields.io/badge/module-instagram-blue.svg">
+    <img alt="socialscan" src="https://img.shields.io/badge/module-socialscan-blue.svg">
+    <img alt="instagram" src="https://img.shields.io/badge/module-instagram-blue.svg">
+    <img alt="tiktok" src="https://img.shields.io/badge/module-tiktok-blue.svg">
 </div>
 
 ---
@@ -52,16 +53,21 @@ Visit the Gitlab Page of the [Project](https://kennbroorg.gitlab.io/ikyweb/)
 
 [Video Demo](https://vimeo.com/347085110 "Video Demo - Click to Watch!")
 
-## Installation 
-  - [Easy Install](EasyInstall)
-  - [Vagrant](Vagrant)
-  - [Manual install (Compacted)](Manual-install-(Compacted))
-  - [Manual install (Detailed)](Manual-install-(Detailed))
+## Installation
+  - [Easy Install](Installation/EasyInstall)
+  - [Vagrant](Installation/Vagrant)
+  - [Manual install (Compacted)](Installation/Manual-install-(Compacted))
+  - [Manual install (Detailed)](Installation/Manual-install-(Detailed))
+## Update
+  - [Soft Update](Update/Soft)
+## Wake Up 
+  - [Turn on the project](Wakeup/WakeUp)
 ## APIs
-  - [APIs through frontend](ApiKeys-through-the-browser)
-  - [APIs through backend](APIs-through-the-backend)
+  - [APIs through frontend](APIs/ApiKeys-through-the-browser)
+  - [APIs through backend](APIs/APIs-through-the-backend)
 ## Backend
-  - [Backend through URLs](Backend-through-url)
-## Disclaimer
-  - [Disclaimer](Backend-through-url)
-
+  - [Backend through URL](Backend/Backend-through-url)
+## Videos
+  - [Installation videos](Videos/Installations)
+  - [Demo videos](Videos/Demos)
+## [Disclaimer](Disclaimer)
