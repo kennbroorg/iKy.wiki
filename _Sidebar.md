@@ -5,9 +5,16 @@
   - [Vagrant](Vagrant)
   - [Manual install (Compacted)](Manual-install-(Compacted))
   - [Manual install (Detailed)](Manual-install-(Detailed))
+- Update
+  - [Soft Update](Soft)
+- Wake Up 
+  - [Turn on the project](WakeUp)
 - APIs
   - [APIs through frontend](ApiKeys-through-the-browser)
   - [APIs through backend](APIs-through-the-backend)
 - Backend
   - [Backend through URL](Backend-through-url)
+- Videos
+  - [Installation videos](Installations)
+  - [Demo videos](Demos)
 - [Disclaimer](Disclaimer)
