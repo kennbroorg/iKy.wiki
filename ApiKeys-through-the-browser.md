@@ -5,3 +5,4 @@ Once the application is loaded in the browser, you should go to the Api Keys opt
 - **Twitter** : Generate the APIs from [here](https://developer.twitter.com/en/docs/basics/authentication/guides/access-tokens.html)
 - **Linkedin** : Only the user and password of your account must be loaded
 - **HaveIBeenPwned** : Generate the APIs from [here](https://haveibeenpwned.com/API/Key)
+- **Emailrep.io** : Generate the APIs from [here](https://emailrep.io/key)
