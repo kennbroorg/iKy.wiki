@@ -54,20 +54,20 @@ Visit the Gitlab Page of the [Project](https://kennbroorg.gitlab.io/ikyweb/)
 [Video Demo](https://vimeo.com/347085110 "Video Demo - Click to Watch!")
 
 ## Installation
-  - [Easy Install](Installation/EasyInstall)
-  - [Vagrant](Installation/Vagrant)
-  - [Manual install (Compacted)](Installation/Manual-install-(Compacted))
-  - [Manual install (Detailed)](Installation/Manual-install-(Detailed))
+  - [Easy Install](EasyInstall)
+  - [Vagrant](Vagrant)
+  - [Manual install (Compacted)](Manual-install-(Compacted))
+  - [Manual install (Detailed)](Manual-install-(Detailed))
 ## Update
-  - [Soft Update](Update/Soft)
+  - [Soft Update](Soft)
 ## Wake Up 
-  - [Turn on the project](Wakeup/WakeUp)
+  - [Turn on the project](WakeUp)
 ## APIs
-  - [APIs through frontend](APIs/ApiKeys-through-the-browser)
-  - [APIs through backend](APIs/APIs-through-the-backend)
+  - [APIs through frontend](ApiKeys-through-the-browser)
+  - [APIs through backend](APIs-through-the-backend)
 ## Backend
-  - [Backend through URL](Backend/Backend-through-url)
+  - [Backend through URL](Backend-through-url)
 ## Videos
-  - [Installation videos](Videos/Installations)
-  - [Demo videos](Videos/Demos)
+  - [Installation videos](Installations)
+  - [Demo videos](Demos)
 ## [Disclaimer](Disclaimer)
