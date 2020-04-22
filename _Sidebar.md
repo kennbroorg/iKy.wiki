@@ -1,6 +1,7 @@
 - [iKy Wiki](Home)
 - [iKy Page](https://kennbroorg.gitlab.io/ikyweb/)
 - Installation
+  - [Docker](Docker)
   - [Easy Install](EasyInstall)
   - [Vagrant](Vagrant)
   - [Manual install (Compacted)](Manual-install-(Compacted))
