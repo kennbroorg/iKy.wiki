@@ -152,4 +152,4 @@ Where
         }
 ```
 
-**Place nice**
+**Play nice**
