@@ -1,24 +1,24 @@
-# Easy Install (or not)
-We create a script that automatically tries to install everything you need to get iKy running
-This script is really new and tries to help those who don't have so much technical knowledge
+<div align="left" style="margin-bottom: 10px;">
+    <h2><img alt="important" height="30" src="https://kennbroorg.gitlab.io/ikyweb/assets/img/important.png"> Easy installation (Python only)</h2>
+</div>
 
-It is tested in **ubuntu 18.04** and **Kali**
+You must install Redis
 
-## Steps to follow
-
-Clone repository
 ```shell
-git clone https://gitlab.com/kennbroorg/iKy.git
+wget http://download.redis.io/redis-stable.tar.gz
+tar xvzf redis-stable.tar.gz
+cd redis-stable
+make
+sudo make install
 ```
 
-Move to the EasyInstall directory
-```shell
-cd $IKY_CLONE/install/iKyEasyInstall # Replace $IKY_CLONE with the corresponding directory
+Go to our [website][website]. Download the ZIP file and unzip it.
+```
+unzip iKy.zip
+cd iKy-pack
+pip install -r requirements.txt
+cd backend
+python app.py -e prod
 ```
 
-Run the following command
-```shell
-./iKyEasyInstall.sh # At some point the script will request credentials for sudo
-```
-
-This script tries to execute all the steps of the manual installation (Maybe I can't, we're sorry for that)
+And, finally, [browse](#browse) it.

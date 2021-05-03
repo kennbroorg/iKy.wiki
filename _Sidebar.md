@@ -1,16 +1,17 @@
 - [iKy Wiki](Home)
 - [iKy Page](https://kennbroorg.gitlab.io/ikyweb/)
 - Installation
-  - [Docker](Docker)
   - [Easy Install](EasyInstall)
-  - [Vagrant](Vagrant)
   - [Manual install (Compacted)](Manual-install-(Compacted))
   - [Manual install (Detailed)](Manual-install-(Detailed))
+  - [Docker](Docker)
+  - [Vagrant](Vagrant)
 - Update
   - [Soft Update](Soft)
 - Wake Up 
   - [Turn on the project](WakeUp)
 - APIs
+  - [Get APIs](ApiKeys-get)
   - [APIs through frontend](ApiKeys-through-the-browser)
   - [APIs through backend](APIs-through-the-backend)
 - Backend
