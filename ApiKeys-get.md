@@ -3,7 +3,7 @@
 Once the application is loaded in the browser, you should get most of the APIs
 
 <h3 id="fullcontact">Fullcontact</h3>
-Generate the APIs from [here](https://support.fullcontact.com/hc/en-us/articles/115003415888-Getting-Started-FullContact-v2-APIs)
+Generate the APIs from [here](https://support.fullcontact.com/portal/en/kb/articles/lost-api-key)
 
 <h3 id="peopledatalabs">PeopleDataLabs</h3>
 Generate the APIs from [aquí](https://www.peopledatalabs.com/signup)
