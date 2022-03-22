@@ -50,7 +50,7 @@ Project iKy is a tool that collects information from an email and shows results 
 Visit the Gitlab Page of the [Project](https://kennbroorg.gitlab.io/ikyweb/)
 
 <div align="center">
-    <img alt="Logo" src="https://kennbroorg.gitlab.io/ikyweb/assets/img/iKySol.gif">
+    <img src="https://kennbroorg.gitlab.io/ikyweb/assets/img/iKySol.gif?raw=true" alt="Logo">
 </div>
 
 <div align="center">
