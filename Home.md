@@ -88,9 +88,11 @@ Visit the Gitlab Page of the [Project](https://kennbroorg.gitlab.io/ikyweb/)
 
 ## Installation
   - [Easy Install](EasyInstall)
-  - [Vagrant](Vagrant)
   - [Manual install (Compacted)](Manual-install-(Compacted))
   - [Manual install (Detailed)](Manual-install-(Detailed))
+  - [Vagrant](Vagrant)
+  - [CheatSheet Install](uploads/a4d8d05bcf23346403fa49d76ce55322/IKYinstall.pdf)
+  - [CheatSheet Install (Spanish)](uploads/fd4429e8b9e4224b90616cb7d4855025/IKYInstalacion.pdf) 
 ## Update
   - [Soft Update](Soft)
 ## Wake Up 
