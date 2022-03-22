@@ -6,6 +6,8 @@
   - [Manual install (Detailed)](Manual-install-(Detailed))
   - [Docker](Docker)
   - [Vagrant](Vagrant)
+  - [Cheatsheet Install](https://github.com/kennbroorg/iKy/files/8320145/IKYInstalacion.pdf)
+  - [Cheatsheet Install (Spanish)](https://github.com/kennbroorg/iKy/files/8320146/IKYinstall.pdf)
 - Update
   - [Soft Update](Soft)
 - Wake Up 
