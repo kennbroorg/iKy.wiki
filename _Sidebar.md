@@ -2,14 +2,12 @@
 - [iKy Page](https://kennbroorg.gitlab.io/ikyweb/)
 - Installation
   - [Easy Install](EasyInstall)
-  - [Manual install (Compacted)](Manual-install-(Compacted))
-  - [Manual install (Detailed)](Manual-install-(Detailed))
   - [Docker](Docker)
   - [Vagrant](Vagrant)
   - [Install Windows WSL](https://github.com/kennbroorg/iKy/files/8320145/IKYInstalacion.pdf)
   - [Install Windows WSL (Spanish)](https://github.com/kennbroorg/iKy/files/8320146/IKYinstall.pdf)
 - Update
-  - [Soft Update](Soft)
+  - [Update](Update)
 - Wake Up 
   - [Turn on the project](WakeUp)
 - APIs
@@ -18,6 +16,10 @@
   - [APIs through backend](APIs-through-the-backend)
 - Backend
   - [Backend through URL](Backend-through-url)
+- Dev
+  - [Manual install (Compacted)](Manual-install-(Compacted))
+  - [Manual install (Detailed)](Manual-install-(Detailed))
+  - [Dev Update](Dev)
 - Videos
   - [Installation videos](Installations)
   - [Demo videos](Demos)
