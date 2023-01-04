@@ -88,14 +88,12 @@ Visit the Gitlab Page of the [Project](https://kennbroorg.gitlab.io/ikyweb/)
 
 ## Installation
   - [Easy Install](EasyInstall)
-  - [Manual install (Compacted)](Manual-install-(Compacted))
-  - [Manual install (Detailed)](Manual-install-(Detailed))
   - [Vagrant](Vagrant)
   - [Docker](Docker)
   - [Install Windows WSL](uploads/a4d8d05bcf23346403fa49d76ce55322/IKYinstall.pdf)
   - [Install Windows WSL (Spanish)](uploads/fd4429e8b9e4224b90616cb7d4855025/IKYInstalacion.pdf) 
 ## Update
-  - [Soft Update](Soft)
+  - [Update](Update)
 ## Wake Up 
   - [Turn on the project](WakeUp)
 ## APIs
@@ -103,6 +101,10 @@ Visit the Gitlab Page of the [Project](https://kennbroorg.gitlab.io/ikyweb/)
   - [APIs through backend](APIs-through-the-backend)
 ## Backend
   - [Backend through URL](Backend-through-url)
+## Dev
+  - [Manual install (Compacted)](Manual-install-(Compacted))
+  - [Manual install (Detailed)](Manual-install-(Detailed))
+  - [Dev Update](Dev)
 ## Videos
   - [Installation videos](Installations)
   - [Demo videos](Demos)
