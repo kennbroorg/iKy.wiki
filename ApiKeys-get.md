@@ -22,7 +22,7 @@ Below is a table with all the fields to fill out
 The fields in apikey.json or in apikey section inside interface for theses **API**s could not be loaded if you have an active session in your browser. You could left this field in blank
 
 <h2 id="peopledatalabs">PeopleDataLabs</h2>
-Generate the APIs from [aquí](https://www.peopledatalabs.com/signup)
+Generate the APIs from [here](https://www.peopledatalabs.com/signup)
 
 <h2 id="linkedin">Linkedin</h2>
 Linkedin changed their authentication process and with that the module in iKy stopped working, but I have found some relatively easy ways to baypass it
