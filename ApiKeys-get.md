@@ -1,9 +1,25 @@
 # Get APIs
 
-Once the application is loaded in the browser, you should get most of the APIs
+Once the application is loaded in the browser, it should get most of the APIs and/or session cookies from the browser.
+Below is a table with all the fields to fill out
 
-<h2 id="fullcontact">Fullcontact</h2>
-Generate the APIs from [here](https://support.fullcontact.com/portal/en/kb/articles/lost-api-key)
+|   **Module**   | **Status** | **Field in apikey** | **Description** |
+| :------------- | :--------: | :--------- | :--------- |
+| Fullcontact    | :octagonal\_sign: |  | Discontinued |
+| PeopleDataLabs | :ok: | peopledatalabs\_key | :free: API **Free**. Explained [here](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#peopledatalabs) |
+| Linkedin | :ok: | linkedin\_li\_at / linkedin\_JSESSIONID [\(***\)](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#postdata) | :free: Cookie browser(:cookie:) method. Explained [here](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#linkedin) |
+| Twitter        | :ok: | twitter\_user / twitter\_pass [\(***\)](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#postdata) | :free: Cookie browser(:cookie:) or user/pass. Explained [here](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#twitter) |
+| Instagram      | :ok: | instagram\_user / instagram\_pass [\(***\)](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#postdata) | :free: Cookie browser(:cookie:) or user/pass. Explained [here](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#instagram) |
+| HaveIBeenPwned | :ok: | haveibeenpwned\_key |:heavy\_dollar\_sign: API **Paid**. Explained [here](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#haveibeenpwned) |
+| Emailrep       | :ok: | emailrep\_key | :free: API **Free**. Explained [here](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#emailrep) |
+| Leaklookup     | :ok: | leaklookup\_key | :free: API **Free**. Explained [here](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#leaklookup) |
+| Spotify        | :ok: | spotify\_client\_id / spotify\_client\_secret | :free: API **Free**. Explained [here](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#spotify) |
+| Twitch         | :ok: | twitch\_client\_id / twitch\_client\_secret | :free: API **Free**. Explained [here](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#twitch) |
+| CSE (Google)   | :ok: | cse\_api\_key / cse\_cx |:free: API **Free**. Explained [here](https://gitlab.com/kennbroorg/iKy/-/wikis/APIs/ApiKeys-get#cse) |
+| Reddit         | :warning: |  | In revision |
+
+<h2 id="postdata">(***) Read this, please</h2>
+The fields in apikey.json or in apikey section inside interface for theses **API**s could not be loaded if you have an active session in your browser. You could left this field in blank
 
 <h2 id="peopledatalabs">PeopleDataLabs</h2>
 Generate the APIs from [aquí](https://www.peopledatalabs.com/signup)
@@ -50,7 +66,7 @@ iKy can't always extract cookies from browsers. Just fill in the user and passwo
 <h2 id="Instagram">Instagram</h2>
 Only the user and password of your account must be loaded in the "instagram_user" and "instagram_pass" in apikeys section in the frontend or in the "apikeys.json"
 
-<h2 id="HaveIBeenPwned">HaveIBeenPwned</h2>
+<h2 id="haveibeenpwned">HaveIBeenPwned</h2>
 Generate the APIs from [here](https://haveibeenpwned.com/API/Key) (Paid)
 
 <h2 id="emailrep">Emailrep.io</h2>
@@ -65,5 +81,5 @@ Generate the APIs from [here](https://developer.spotify.com/dashboard/applicatio
 <h2 id="twitch">Twitch</h2>
 Generate the APIs from [here](https://dev.twitch.tv/docs/api/)
 
-<h2 id="twitch">Google CSE</h2>
+<h2 id="cse">Google CSE</h2>
 Generate the APIs from [here](https://developers.google.com/custom-search/v1/overview)
